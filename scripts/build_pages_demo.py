@@ -48,7 +48,7 @@ ENDPOINTS = [
 
 DEMO_BAR = """<div class="gh-demo-bar" role="note">
   <span><strong>GitHub Pages 静态演示</strong> · 只读 · 示例数据，写操作不会保存</span>
-  <a href="https://github.com/Rainycrew/Mtpan-" target="_blank" rel="noopener">View source ↗</a>
+  <a href="https://github.com/Rainycrew/mtpan" target="_blank" rel="noopener">View source ↗</a>
 </div>"""
 
 DEMO_CSS = """.gh-demo-bar {
