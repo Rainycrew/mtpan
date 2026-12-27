@@ -1,0 +1,60 @@
+{
+ "ok": true,
+ "data": [
+  {
+   "id": 2,
+   "title": "开题报告三稿提交截止：本周日 23:59",
+   "type": "text",
+   "content": "提交到学院系统，并在共享文档里同步一份 PDF。格式按研究生院模板。",
+   "file_url": null,
+   "has_attachment": false,
+   "pinned": true,
+   "created_at": "2026-12-27T09:01:27Z"
+  },
+  {
+   "id": 1,
+   "title": "本周组会改到周四 19:00",
+   "type": "text",
+   "content": "原定周三晚的组会顺延一天，地点仍是信息楼 A401，请提前把本周实验进度表发到群里。",
+   "file_url": null,
+   "has_attachment": false,
+   "pinned": true,
+   "created_at": "2026-12-27T09:01:27Z"
+  },
+  {
+   "id": 5,
+   "title": "文献综述参考模板（附件）",
+   "type": "file",
+   "content": "导师整理的中文综述写作模板，含章节结构与常用句式。",
+   "file_url": null,
+   "has_attachment": false,
+   "pinned": false,
+   "created_at": "2026-12-27T09:01:27Z"
+  },
+  {
+   "id": 4,
+   "title": "会议投稿摘要截止提醒",
+   "type": "link",
+   "content": "AAAI 摘要注册截止还有 11 天，投稿系统与模板见官网。",
+   "file_url": "https://example.org/cfp",
+   "has_attachment": true,
+   "pinned": false,
+   "created_at": "2026-12-27T09:01:27Z"
+  },
+  {
+   "id": 3,
+   "title": "图计算实验室服务器维护通知",
+   "type": "text",
+   "content": "周六 08:00-14:00 停机维护，期间 GPU 不可用，请提前把长任务改期。",
+   "file_url": null,
+   "has_attachment": false,
+   "pinned": false,
+   "created_at": "2026-12-27T09:01:27Z"
+  }
+ ],
+ "meta": {
+  "total": 5,
+  "pinned_count": 2,
+  "returned": 5
+ }
+}

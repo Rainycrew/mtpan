@@ -1,0 +1,442 @@
+{
+ "ok": true,
+ "data": [
+  {
+   "id": 1,
+   "week_day": 1,
+   "weekday_label": "周一",
+   "period": 1,
+   "period_span": 1,
+   "end_period": 1,
+   "course": "高级机器学习",
+   "room": "理科楼 302",
+   "teacher": "示例教师A",
+   "note": null,
+   "week_from": 1,
+   "week_to": 18,
+   "week_parity": "all",
+   "week_label": "1-18 周",
+   "start": "08:40",
+   "end": "09:20"
+  },
+  {
+   "id": 2,
+   "week_day": 1,
+   "weekday_label": "周一",
+   "period": 3,
+   "period_span": 1,
+   "end_period": 3,
+   "course": "随机过程",
+   "room": "数学楼 115",
+   "teacher": "示例教师B",
+   "note": null,
+   "week_from": 1,
+   "week_to": 18,
+   "week_parity": "all",
+   "week_label": "1-18 周",
+   "start": "10:25",
+   "end": "11:05"
+  },
+  {
+   "id": 3,
+   "week_day": 1,
+   "weekday_label": "周一",
+   "period": 9,
+   "period_span": 1,
+   "end_period": 9,
+   "course": "图神经网络专题",
+   "room": "信息楼 A401",
+   "teacher": "示例教师C",
+   "note": null,
+   "week_from": 1,
+   "week_to": 18,
+   "week_parity": "all",
+   "week_label": "1-18 周",
+   "start": "17:50",
+   "end": "18:30"
+  },
+  {
+   "id": 4,
+   "week_day": 2,
+   "weekday_label": "周二",
+   "period": 2,
+   "period_span": 1,
+   "end_period": 2,
+   "course": "优化理论",
+   "room": "数学楼 220",
+   "teacher": "示例教师B",
+   "note": null,
+   "week_from": 1,
+   "week_to": 18,
+   "week_parity": "all",
+   "week_label": "1-18 周",
+   "start": "09:25",
+   "end": "10:05"
+  },
+  {
+   "id": 5,
+   "week_day": 2,
+   "weekday_label": "周二",
+   "period": 6,
+   "period_span": 1,
+   "end_period": 6,
+   "course": "学术英语写作",
+   "room": "外语楼 210",
+   "teacher": "示例教师D",
+   "note": null,
+   "week_from": 1,
+   "week_to": 18,
+   "week_parity": "all",
+   "week_label": "1-18 周",
+   "start": "14:15",
+   "end": "14:55"
+  },
+  {
+   "id": 6,
+   "week_day": 3,
+   "weekday_label": "周三",
+   "period": 1,
+   "period_span": 1,
+   "end_period": 1,
+   "course": "高级机器学习",
+   "room": "理科楼 302",
+   "teacher": "示例教师A",
+   "note": null,
+   "week_from": 1,
+   "week_to": 18,
+   "week_parity": "all",
+   "week_label": "1-18 周",
+   "start": "08:40",
+   "end": "09:20"
+  },
+  {
+   "id": 7,
+   "week_day": 3,
+   "weekday_label": "周三",
+   "period": 5,
+   "period_span": 1,
+   "end_period": 5,
+   "course": "科研实践",
+   "room": "图计算实验室",
+   "teacher": "示例教师C",
+   "note": null,
+   "week_from": 1,
+   "week_to": 18,
+   "week_parity": "all",
+   "week_label": "1-18 周",
+   "start": "13:30",
+   "end": "14:10"
+  },
+  {
+   "id": 8,
+   "week_day": 4,
+   "weekday_label": "周四",
+   "period": 3,
+   "period_span": 1,
+   "end_period": 3,
+   "course": "随机过程",
+   "room": "数学楼 115",
+   "teacher": "示例教师B",
+   "note": null,
+   "week_from": 1,
+   "week_to": 18,
+   "week_parity": "all",
+   "week_label": "1-18 周",
+   "start": "10:25",
+   "end": "11:05"
+  },
+  {
+   "id": 9,
+   "week_day": 4,
+   "weekday_label": "周四",
+   "period": 7,
+   "period_span": 1,
+   "end_period": 7,
+   "course": "组会汇报",
+   "room": "信息楼 A401",
+   "teacher": "导师组",
+   "note": null,
+   "week_from": 1,
+   "week_to": 18,
+   "week_parity": "all",
+   "week_label": "1-18 周",
+   "start": "15:15",
+   "end": "15:55"
+  },
+  {
+   "id": 10,
+   "week_day": 5,
+   "weekday_label": "周五",
+   "period": 2,
+   "period_span": 1,
+   "end_period": 2,
+   "course": "优化理论",
+   "room": "数学楼 220",
+   "teacher": "示例教师B",
+   "note": null,
+   "week_from": 1,
+   "week_to": 18,
+   "week_parity": "all",
+   "week_label": "1-18 周",
+   "start": "09:25",
+   "end": "10:05"
+  },
+  {
+   "id": 11,
+   "week_day": 5,
+   "weekday_label": "周五",
+   "period": 9,
+   "period_span": 1,
+   "end_period": 9,
+   "course": "论文研讨",
+   "room": "图计算实验室",
+   "teacher": "示例教师C",
+   "note": null,
+   "week_from": 1,
+   "week_to": 18,
+   "week_parity": "all",
+   "week_label": "1-18 周",
+   "start": "17:50",
+   "end": "18:30"
+  }
+ ],
+ "meta": {
+  "periods": [
+   {
+    "period": 1,
+    "start": "08:40",
+    "end": "09:20",
+    "label": "第 1 节"
+   },
+   {
+    "period": 2,
+    "start": "09:25",
+    "end": "10:05",
+    "label": "第 2 节"
+   },
+   {
+    "period": 3,
+    "start": "10:25",
+    "end": "11:05",
+    "label": "第 3 节"
+   },
+   {
+    "period": 4,
+    "start": "11:10",
+    "end": "11:50",
+    "label": "第 4 节"
+   },
+   {
+    "period": 5,
+    "start": "13:30",
+    "end": "14:10",
+    "label": "第 5 节"
+   },
+   {
+    "period": 6,
+    "start": "14:15",
+    "end": "14:55",
+    "label": "第 6 节"
+   },
+   {
+    "period": 7,
+    "start": "15:15",
+    "end": "15:55",
+    "label": "第 7 节"
+   },
+   {
+    "period": 8,
+    "start": "16:00",
+    "end": "16:40",
+    "label": "第 8 节"
+   },
+   {
+    "period": 9,
+    "start": "17:50",
+    "end": "18:30",
+    "label": "第 9 节"
+   },
+   {
+    "period": 10,
+    "start": "18:35",
+    "end": "19:15",
+    "label": "第 10 节"
+   },
+   {
+    "period": 11,
+    "start": "19:20",
+    "end": "20:00",
+    "label": "第 11 节"
+   },
+   {
+    "period": 12,
+    "start": "20:05",
+    "end": "20:45",
+    "label": "第 12 节"
+   }
+  ],
+  "weekdays": [
+   {
+    "value": 1,
+    "label": "周一"
+   },
+   {
+    "value": 2,
+    "label": "周二"
+   },
+   {
+    "value": 3,
+    "label": "周三"
+   },
+   {
+    "value": 4,
+    "label": "周四"
+   },
+   {
+    "value": 5,
+    "label": "周五"
+   },
+   {
+    "value": 6,
+    "label": "周六"
+   },
+   {
+    "value": 7,
+    "label": "周日"
+   }
+  ],
+  "today_weekday": 7,
+  "current_period": null,
+  "now": "17:01",
+  "today": "2026-12-27",
+  "total": 11,
+  "weeks": [
+   {
+    "week": 1,
+    "parity": "odd",
+    "count": 11,
+    "is_current": false
+   },
+   {
+    "week": 2,
+    "parity": "even",
+    "count": 11,
+    "is_current": false
+   },
+   {
+    "week": 3,
+    "parity": "odd",
+    "count": 11,
+    "is_current": false
+   },
+   {
+    "week": 4,
+    "parity": "even",
+    "count": 11,
+    "is_current": true
+   },
+   {
+    "week": 5,
+    "parity": "odd",
+    "count": 11,
+    "is_current": false
+   },
+   {
+    "week": 6,
+    "parity": "even",
+    "count": 11,
+    "is_current": false
+   },
+   {
+    "week": 7,
+    "parity": "odd",
+    "count": 11,
+    "is_current": false
+   },
+   {
+    "week": 8,
+    "parity": "even",
+    "count": 11,
+    "is_current": false
+   },
+   {
+    "week": 9,
+    "parity": "odd",
+    "count": 11,
+    "is_current": false
+   },
+   {
+    "week": 10,
+    "parity": "even",
+    "count": 11,
+    "is_current": false
+   },
+   {
+    "week": 11,
+    "parity": "odd",
+    "count": 11,
+    "is_current": false
+   },
+   {
+    "week": 12,
+    "parity": "even",
+    "count": 11,
+    "is_current": false
+   },
+   {
+    "week": 13,
+    "parity": "odd",
+    "count": 11,
+    "is_current": false
+   },
+   {
+    "week": 14,
+    "parity": "even",
+    "count": 11,
+    "is_current": false
+   },
+   {
+    "week": 15,
+    "parity": "odd",
+    "count": 11,
+    "is_current": false
+   },
+   {
+    "week": 16,
+    "parity": "even",
+    "count": 11,
+    "is_current": false
+   },
+   {
+    "week": 17,
+    "parity": "odd",
+    "count": 11,
+    "is_current": false
+   },
+   {
+    "week": 18,
+    "parity": "even",
+    "count": 11,
+    "is_current": false
+   },
+   {
+    "week": 19,
+    "parity": "odd",
+    "count": 0,
+    "is_current": false
+   },
+   {
+    "week": 20,
+    "parity": "even",
+    "count": 0,
+    "is_current": false
+   }
+  ],
+  "semester_start": "2026-11-30",
+  "current_week": 4,
+  "current_week_parity": "even",
+  "total_weeks": 20,
+  "configured": true,
+  "selected_week": null
+ }
+}

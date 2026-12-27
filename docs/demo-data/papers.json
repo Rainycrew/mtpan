@@ -1,0 +1,90 @@
+{
+ "ok": true,
+ "data": [
+  {
+   "id": 3,
+   "direction": "联邦学习",
+   "topic": "非独立同分布下的联邦图学习通信压缩",
+   "stage": "选题",
+   "stage_index": 0,
+   "stage_percent": 20,
+   "note": "方向刚定，正在读 15 篇核心文献，准备写研究现状。",
+   "file_url": null,
+   "has_attachment": false,
+   "is_public": false,
+   "created_at": "2026-12-27T09:01:27Z",
+   "updated_at": "2026-12-27T09:01:27Z"
+  },
+  {
+   "id": 2,
+   "direction": "时序异常检测",
+   "topic": "基于对比学习的工业时序异常检测",
+   "stage": "开题",
+   "stage_index": 1,
+   "stage_percent": 40,
+   "note": "开题报告已通过，正在复现 3 个强基线，预计下月进入实验阶段。",
+   "file_url": null,
+   "has_attachment": false,
+   "is_public": true,
+   "created_at": "2026-12-27T09:01:27Z",
+   "updated_at": "2026-12-27T09:01:27Z"
+  },
+  {
+   "id": 1,
+   "direction": "图机器学习",
+   "topic": "面向小样本场景的异构图节点分类方法研究",
+   "stage": "初稿",
+   "stage_index": 2,
+   "stage_percent": 60,
+   "note": "已完成方法章节，正在补 4 个数据集的对比实验；下一步补消融与显著性检验。",
+   "file_url": null,
+   "has_attachment": false,
+   "is_public": true,
+   "created_at": "2026-12-27T09:01:27Z",
+   "updated_at": "2026-12-27T09:01:27Z"
+  }
+ ],
+ "meta": {
+  "stats": {
+   "total": 3,
+   "by_stage": {
+    "选题": 1,
+    "开题": 1,
+    "初稿": 1,
+    "修改": 0,
+    "定稿": 0
+   },
+   "stages": [
+    {
+     "name": "选题",
+     "count": 1
+    },
+    {
+     "name": "开题",
+     "count": 1
+    },
+    {
+     "name": "初稿",
+     "count": 1
+    },
+    {
+     "name": "修改",
+     "count": 0
+    },
+    {
+     "name": "定稿",
+     "count": 0
+    }
+   ],
+   "overall_percent": 40,
+   "other": 0
+  },
+  "stages": [
+   "选题",
+   "开题",
+   "初稿",
+   "修改",
+   "定稿"
+  ]
+ }
+}

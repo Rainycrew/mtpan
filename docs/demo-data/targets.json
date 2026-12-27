@@ -1,0 +1,91 @@
+{
+ "ok": true,
+ "data": [
+  {
+   "id": 1,
+   "school": "示例大学 A",
+   "major": "计算机科学与技术（示例）",
+   "tier": "reach",
+   "tier_label": "冲刺",
+   "city": "示例城市",
+   "exam_date": "2027-10-23",
+   "days_left": 300,
+   "note": "演示数据：冲刺档",
+   "link": "https://example.org/a",
+   "is_public": true,
+   "created_at": "2026-12-27T09:01:27Z",
+   "updated_at": "2026-12-27T09:01:27Z"
+  },
+  {
+   "id": 2,
+   "school": "示例大学 B",
+   "major": "软件工程（示例）",
+   "tier": "match",
+   "tier_label": "稳妥",
+   "city": "示例城市",
+   "exam_date": "2027-10-23",
+   "days_left": 300,
+   "note": "演示数据：稳妥档",
+   "link": "https://example.org/b",
+   "is_public": true,
+   "created_at": "2026-12-27T09:01:27Z",
+   "updated_at": "2026-12-27T09:01:27Z"
+  },
+  {
+   "id": 3,
+   "school": "示例大学 C",
+   "major": "数据科学（示例）",
+   "tier": "safe",
+   "tier_label": "保底",
+   "city": "示例城市",
+   "exam_date": "2027-10-23",
+   "days_left": 300,
+   "note": "演示数据：保底档",
+   "link": "https://example.org/c",
+   "is_public": true,
+   "created_at": "2026-12-27T09:01:27Z",
+   "updated_at": "2026-12-27T09:01:27Z"
+  }
+ ],
+ "meta": {
+  "stats": {
+   "total": 3,
+   "by_tier": {
+    "reach": 1,
+    "match": 1,
+    "safe": 1
+   },
+   "nearest": {
+    "id": 1,
+    "school": "示例大学 A",
+    "major": "计算机科学与技术（示例）",
+    "tier": "reach",
+    "tier_label": "冲刺",
+    "city": "示例城市",
+    "exam_date": "2027-10-23",
+    "days_left": 300,
+    "note": "演示数据：冲刺档",
+    "link": "https://example.org/a",
+    "is_public": true,
+    "created_at": "2026-12-27T09:01:27Z",
+    "updated_at": "2026-12-27T09:01:27Z"
+   },
+   "next_exam_date": "2027-10-23",
+   "next_exam_days": 300
+  },
+  "tiers": [
+   {
+    "value": "reach",
+    "label": "冲刺"
+   },
+   {
+    "value": "match",
+    "label": "稳妥"
+   },
+   {
+    "value": "safe",
+    "label": "保底"
+   }
+  ]
+ }
+}

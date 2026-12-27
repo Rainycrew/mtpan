@@ -1,0 +1,66 @@
+{
+ "ok": true,
+ "data": [
+  {
+   "id": 1,
+   "name": "课程知识库",
+   "summary": "整理课程笔记与复习资料的示例项目",
+   "status": "active",
+   "status_label": "进行中",
+   "progress": 45,
+   "role": "学习者",
+   "start_date": "2026-11-27",
+   "due_date": "2027-01-26",
+   "days_left": 30,
+   "link": "https://example.org/project",
+   "note": "演示项目，可自由替换",
+   "is_public": true,
+   "created_at": "2026-12-27T09:01:27Z",
+   "updated_at": "2026-12-27T09:01:27Z"
+  },
+  {
+   "id": 2,
+   "name": "毕业设计（示例）",
+   "summary": "用于展示已完成状态的示例项目",
+   "status": "done",
+   "status_label": "已完成",
+   "progress": 100,
+   "role": "学习者",
+   "start_date": "2026-06-30",
+   "due_date": "2026-12-17",
+   "days_left": -10,
+   "link": null,
+   "note": "演示数据",
+   "is_public": true,
+   "created_at": "2026-12-27T09:01:27Z",
+   "updated_at": "2026-12-27T09:01:27Z"
+  }
+ ],
+ "meta": {
+  "stats": {
+   "total": 2,
+   "by_status": {
+    "active": 1,
+    "paused": 0,
+    "done": 1
+   },
+   "active": 1,
+   "done": 1,
+   "average_progress": 72
+  },
+  "statuses": [
+   {
+    "value": "active",
+    "label": "进行中"
+   },
+   {
+    "value": "paused",
+    "label": "已搁置"
+   },
+   {
+    "value": "done",
+    "label": "已完成"
+   }
+  ]
+ }
+}

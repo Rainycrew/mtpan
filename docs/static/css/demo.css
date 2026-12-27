@@ -1,0 +1,9 @@
+.gh-demo-bar {
+  display: flex; align-items: center; justify-content: center; gap: 8px 18px;
+  flex-wrap: wrap; padding: 8px 16px; background: #1b1b1a; color: #f6f6f4;
+  font: 500 12px/1.6 "Inter", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  letter-spacing: .01em;
+}
+.gh-demo-bar strong { color: #fff; font-weight: 650; }
+.gh-demo-bar a { color: #d9e5ff; text-decoration: underline; text-underline-offset: 2px; }
+.gh-demo-bar a:hover { color: #fff; }

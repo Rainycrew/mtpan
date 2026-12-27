@@ -1,0 +1,571 @@
+{
+ "ok": true,
+ "data": {
+  "generated_at": "2026-12-27T17:01:27.370981",
+  "date": {
+   "iso": "2026-12-27",
+   "weekday": 7,
+   "weekday_label": "周日",
+   "now": "17:01",
+   "is_weekend": true,
+   "week": 4,
+   "week_label": "第 4 周（双周）",
+   "week_parity": "even",
+   "semester_start": "2026-11-30"
+  },
+  "status": {
+   "status_text": "正在学习，稍后回复",
+   "status_type": "study",
+   "updated_at": "2026-12-27T09:01:27Z",
+   "is_set": true
+  },
+  "schedule": {
+   "weekday": 7,
+   "weekday_label": "周日",
+   "now": "17:01",
+   "current_period": null,
+   "periods": [
+    {
+     "period": 1,
+     "start": "08:40",
+     "end": "09:20",
+     "label": "第 1 节"
+    },
+    {
+     "period": 2,
+     "start": "09:25",
+     "end": "10:05",
+     "label": "第 2 节"
+    },
+    {
+     "period": 3,
+     "start": "10:25",
+     "end": "11:05",
+     "label": "第 3 节"
+    },
+    {
+     "period": 4,
+     "start": "11:10",
+     "end": "11:50",
+     "label": "第 4 节"
+    },
+    {
+     "period": 5,
+     "start": "13:30",
+     "end": "14:10",
+     "label": "第 5 节"
+    },
+    {
+     "period": 6,
+     "start": "14:15",
+     "end": "14:55",
+     "label": "第 6 节"
+    },
+    {
+     "period": 7,
+     "start": "15:15",
+     "end": "15:55",
+     "label": "第 7 节"
+    },
+    {
+     "period": 8,
+     "start": "16:00",
+     "end": "16:40",
+     "label": "第 8 节"
+    },
+    {
+     "period": 9,
+     "start": "17:50",
+     "end": "18:30",
+     "label": "第 9 节"
+    },
+    {
+     "period": 10,
+     "start": "18:35",
+     "end": "19:15",
+     "label": "第 10 节"
+    },
+    {
+     "period": 11,
+     "start": "19:20",
+     "end": "20:00",
+     "label": "第 11 节"
+    },
+    {
+     "period": 12,
+     "start": "20:05",
+     "end": "20:45",
+     "label": "第 12 节"
+    }
+   ],
+   "items": [],
+   "current_course": null,
+   "next_course": null,
+   "skipped_this_week": 0,
+   "semester_start": "2026-11-30",
+   "current_week": 4,
+   "current_week_parity": "even",
+   "total_weeks": 20,
+   "configured": true,
+   "week_overview": [
+    {
+     "week_day": 1,
+     "label": "周一",
+     "short": "一",
+     "count": 3,
+     "courses": [
+      {
+       "id": 1,
+       "course": "高级机器学习",
+       "period": 1,
+       "room": "理科楼 302"
+      },
+      {
+       "id": 2,
+       "course": "随机过程",
+       "period": 3,
+       "room": "数学楼 115"
+      },
+      {
+       "id": 3,
+       "course": "图神经网络专题",
+       "period": 9,
+       "room": "信息楼 A401"
+      }
+     ]
+    },
+    {
+     "week_day": 2,
+     "label": "周二",
+     "short": "二",
+     "count": 2,
+     "courses": [
+      {
+       "id": 4,
+       "course": "优化理论",
+       "period": 2,
+       "room": "数学楼 220"
+      },
+      {
+       "id": 5,
+       "course": "学术英语写作",
+       "period": 6,
+       "room": "外语楼 210"
+      }
+     ]
+    },
+    {
+     "week_day": 3,
+     "label": "周三",
+     "short": "三",
+     "count": 2,
+     "courses": [
+      {
+       "id": 6,
+       "course": "高级机器学习",
+       "period": 1,
+       "room": "理科楼 302"
+      },
+      {
+       "id": 7,
+       "course": "科研实践",
+       "period": 5,
+       "room": "图计算实验室"
+      }
+     ]
+    },
+    {
+     "week_day": 4,
+     "label": "周四",
+     "short": "四",
+     "count": 2,
+     "courses": [
+      {
+       "id": 8,
+       "course": "随机过程",
+       "period": 3,
+       "room": "数学楼 115"
+      },
+      {
+       "id": 9,
+       "course": "组会汇报",
+       "period": 7,
+       "room": "信息楼 A401"
+      }
+     ]
+    },
+    {
+     "week_day": 5,
+     "label": "周五",
+     "short": "五",
+     "count": 2,
+     "courses": [
+      {
+       "id": 10,
+       "course": "优化理论",
+       "period": 2,
+       "room": "数学楼 220"
+      },
+      {
+       "id": 11,
+       "course": "论文研讨",
+       "period": 9,
+       "room": "图计算实验室"
+      }
+     ]
+    },
+    {
+     "week_day": 6,
+     "label": "周六",
+     "short": "六",
+     "count": 0,
+     "courses": []
+    },
+    {
+     "week_day": 7,
+     "label": "周日",
+     "short": "日",
+     "count": 0,
+     "courses": []
+    }
+   ],
+   "week_total": 11
+  },
+  "exams": {
+   "nearest": {
+    "id": 2,
+    "name": "学术英语写作",
+    "date": "2027-01-02T10:00",
+    "date_display": "2027-01-02",
+    "has_time": true,
+    "time_display": "10:00",
+    "status": "upcoming",
+    "note": "交课程论文初稿 + 口头汇报",
+    "days_left": 6,
+    "state": "upcoming"
+   },
+   "items": [
+    {
+     "id": 2,
+     "name": "学术英语写作",
+     "date": "2027-01-02T10:00",
+     "date_display": "2027-01-02",
+     "has_time": true,
+     "time_display": "10:00",
+     "status": "upcoming",
+     "note": "交课程论文初稿 + 口头汇报",
+     "days_left": 6,
+     "state": "upcoming"
+    },
+    {
+     "id": 3,
+     "name": "高级机器学习期末",
+     "date": "2027-01-09T14:00",
+     "date_display": "2027-01-09",
+     "has_time": true,
+     "time_display": "14:00",
+     "status": "upcoming",
+     "note": "开卷，重点：图表示与注意力",
+     "days_left": 13,
+     "state": "upcoming"
+    },
+    {
+     "id": 4,
+     "name": "优化理论期末",
+     "date": "2027-01-16T09:00",
+     "date_display": "2027-01-16",
+     "has_time": true,
+     "time_display": "09:00",
+     "status": "upcoming",
+     "note": "考场：数学楼 301",
+     "days_left": 20,
+     "state": "upcoming"
+    }
+   ],
+   "live_count": 3,
+   "expired_count": 0,
+   "total": 4
+  },
+  "todos": {
+   "items": [
+    {
+     "id": 4,
+     "title": "预约下周三与导师的面谈时间",
+     "done": false,
+     "created_at": "2026-12-27T09:01:27Z"
+    },
+    {
+     "id": 3,
+     "title": "把开题报告三稿发给导师",
+     "done": false,
+     "created_at": "2026-12-27T09:01:27Z"
+    },
+    {
+     "id": 2,
+     "title": "整理 12 月实验记录，补齐随机种子说明",
+     "done": false,
+     "created_at": "2026-12-27T09:01:27Z"
+    },
+    {
+     "id": 1,
+     "title": "复现 GCN 基线，核对三个数据集上的指标",
+     "done": false,
+     "created_at": "2026-12-27T09:01:27Z"
+    }
+   ],
+   "pending": 4,
+   "done": 1,
+   "total": 5
+  },
+  "papers": {
+   "stats": {
+    "total": 3,
+    "by_stage": {
+     "选题": 1,
+     "开题": 1,
+     "初稿": 1,
+     "修改": 0,
+     "定稿": 0
+    },
+    "stages": [
+     {
+      "name": "选题",
+      "count": 1
+     },
+     {
+      "name": "开题",
+      "count": 1
+     },
+     {
+      "name": "初稿",
+      "count": 1
+     },
+     {
+      "name": "修改",
+      "count": 0
+     },
+     {
+      "name": "定稿",
+      "count": 0
+     }
+    ],
+    "overall_percent": 40,
+    "other": 0
+   },
+   "items": [
+    {
+     "id": 3,
+     "direction": "联邦学习",
+     "topic": "非独立同分布下的联邦图学习通信压缩",
+     "stage": "选题",
+     "stage_index": 0,
+     "stage_percent": 20,
+     "note": "方向刚定，正在读 15 篇核心文献，准备写研究现状。",
+     "file_url": null,
+     "has_attachment": false,
+     "is_public": false,
+     "created_at": "2026-12-27T09:01:27Z",
+     "updated_at": "2026-12-27T09:01:27Z"
+    },
+    {
+     "id": 2,
+     "direction": "时序异常检测",
+     "topic": "基于对比学习的工业时序异常检测",
+     "stage": "开题",
+     "stage_index": 1,
+     "stage_percent": 40,
+     "note": "开题报告已通过，正在复现 3 个强基线，预计下月进入实验阶段。",
+     "file_url": null,
+     "has_attachment": false,
+     "is_public": true,
+     "created_at": "2026-12-27T09:01:27Z",
+     "updated_at": "2026-12-27T09:01:27Z"
+    },
+    {
+     "id": 1,
+     "direction": "图机器学习",
+     "topic": "面向小样本场景的异构图节点分类方法研究",
+     "stage": "初稿",
+     "stage_index": 2,
+     "stage_percent": 60,
+     "note": "已完成方法章节，正在补 4 个数据集的对比实验；下一步补消融与显著性检验。",
+     "file_url": null,
+     "has_attachment": false,
+     "is_public": true,
+     "created_at": "2026-12-27T09:01:27Z",
+     "updated_at": "2026-12-27T09:01:27Z"
+    }
+   ]
+  },
+  "projects": {
+   "stats": {
+    "total": 2,
+    "by_status": {
+     "active": 1,
+     "paused": 0,
+     "done": 1
+    },
+    "active": 1,
+    "done": 1,
+    "average_progress": 72
+   },
+   "items": [
+    {
+     "id": 1,
+     "name": "课程知识库",
+     "summary": "整理课程笔记与复习资料的示例项目",
+     "status": "active",
+     "status_label": "进行中",
+     "progress": 45,
+     "role": "学习者",
+     "start_date": "2026-11-27",
+     "due_date": "2027-01-26",
+     "days_left": 30,
+     "link": "https://example.org/project",
+     "note": "演示项目，可自由替换",
+     "is_public": true,
+     "created_at": "2026-12-27T09:01:27Z",
+     "updated_at": "2026-12-27T09:01:27Z"
+    },
+    {
+     "id": 2,
+     "name": "毕业设计（示例）",
+     "summary": "用于展示已完成状态的示例项目",
+     "status": "done",
+     "status_label": "已完成",
+     "progress": 100,
+     "role": "学习者",
+     "start_date": "2026-06-30",
+     "due_date": "2026-12-17",
+     "days_left": -10,
+     "link": null,
+     "note": "演示数据",
+     "is_public": true,
+     "created_at": "2026-12-27T09:01:27Z",
+     "updated_at": "2026-12-27T09:01:27Z"
+    }
+   ],
+   "total": 2
+  },
+  "targets": {
+   "stats": {
+    "total": 3,
+    "by_tier": {
+     "reach": 1,
+     "match": 1,
+     "safe": 1
+    },
+    "nearest": {
+     "id": 1,
+     "school": "示例大学 A",
+     "major": "计算机科学与技术（示例）",
+     "tier": "reach",
+     "tier_label": "冲刺",
+     "city": "示例城市",
+     "exam_date": "2027-10-23",
+     "days_left": 300,
+     "note": "演示数据：冲刺档",
+     "link": "https://example.org/a",
+     "is_public": true,
+     "created_at": "2026-12-27T09:01:27Z",
+     "updated_at": "2026-12-27T09:01:27Z"
+    },
+    "next_exam_date": "2027-10-23",
+    "next_exam_days": 300
+   },
+   "items": [
+    {
+     "id": 1,
+     "school": "示例大学 A",
+     "major": "计算机科学与技术（示例）",
+     "tier": "reach",
+     "tier_label": "冲刺",
+     "city": "示例城市",
+     "exam_date": "2027-10-23",
+     "days_left": 300,
+     "note": "演示数据：冲刺档",
+     "link": "https://example.org/a",
+     "is_public": true,
+     "created_at": "2026-12-27T09:01:27Z",
+     "updated_at": "2026-12-27T09:01:27Z"
+    },
+    {
+     "id": 2,
+     "school": "示例大学 B",
+     "major": "软件工程（示例）",
+     "tier": "match",
+     "tier_label": "稳妥",
+     "city": "示例城市",
+     "exam_date": "2027-10-23",
+     "days_left": 300,
+     "note": "演示数据：稳妥档",
+     "link": "https://example.org/b",
+     "is_public": true,
+     "created_at": "2026-12-27T09:01:27Z",
+     "updated_at": "2026-12-27T09:01:27Z"
+    },
+    {
+     "id": 3,
+     "school": "示例大学 C",
+     "major": "数据科学（示例）",
+     "tier": "safe",
+     "tier_label": "保底",
+     "city": "示例城市",
+     "exam_date": "2027-10-23",
+     "days_left": 300,
+     "note": "演示数据：保底档",
+     "link": "https://example.org/c",
+     "is_public": true,
+     "created_at": "2026-12-27T09:01:27Z",
+     "updated_at": "2026-12-27T09:01:27Z"
+    }
+   ],
+   "total": 3
+  },
+  "notifications": {
+   "items": [
+    {
+     "id": 2,
+     "title": "开题报告三稿提交截止：本周日 23:59",
+     "type": "text",
+     "content": "提交到学院系统，并在共享文档里同步一份 PDF。格式按研究生院模板。",
+     "file_url": null,
+     "has_attachment": false,
+     "pinned": true,
+     "created_at": "2026-12-27T09:01:27Z"
+    },
+    {
+     "id": 1,
+     "title": "本周组会改到周四 19:00",
+     "type": "text",
+     "content": "原定周三晚的组会顺延一天，地点仍是信息楼 A401，请提前把本周实验进度表发到群里。",
+     "file_url": null,
+     "has_attachment": false,
+     "pinned": true,
+     "created_at": "2026-12-27T09:01:27Z"
+    },
+    {
+     "id": 5,
+     "title": "文献综述参考模板（附件）",
+     "type": "file",
+     "content": "导师整理的中文综述写作模板，含章节结构与常用句式。",
+     "file_url": null,
+     "has_attachment": false,
+     "pinned": false,
+     "created_at": "2026-12-27T09:01:27Z"
+    }
+   ],
+   "total": 5,
+   "pinned_count": 2
+  },
+  "summary": {
+   "today_course_count": 0,
+   "current_course": null,
+   "next_exam_name": "学术英语写作",
+   "next_exam_days": 6,
+   "pending_todos": 4,
+   "paper_percent": 40,
+   "paper_total": 3
+  }
+ }
+}

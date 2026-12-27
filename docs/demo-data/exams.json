@@ -1,0 +1,59 @@
+{
+ "ok": true,
+ "data": [
+  {
+   "id": 1,
+   "name": "随机过程期末",
+   "date": "2026-12-18T09:00",
+   "date_display": "2026-12-18",
+   "has_time": true,
+   "time_display": "09:00",
+   "status": "finished",
+   "note": "闭卷，可带一张 A4 手写公式",
+   "days_left": -9,
+   "state": "finished"
+  },
+  {
+   "id": 2,
+   "name": "学术英语写作",
+   "date": "2027-01-02T10:00",
+   "date_display": "2027-01-02",
+   "has_time": true,
+   "time_display": "10:00",
+   "status": "upcoming",
+   "note": "交课程论文初稿 + 口头汇报",
+   "days_left": 6,
+   "state": "upcoming"
+  },
+  {
+   "id": 3,
+   "name": "高级机器学习期末",
+   "date": "2027-01-09T14:00",
+   "date_display": "2027-01-09",
+   "has_time": true,
+   "time_display": "14:00",
+   "status": "upcoming",
+   "note": "开卷，重点：图表示与注意力",
+   "days_left": 13,
+   "state": "upcoming"
+  },
+  {
+   "id": 4,
+   "name": "优化理论期末",
+   "date": "2027-01-16T09:00",
+   "date_display": "2027-01-16",
+   "has_time": true,
+   "time_display": "09:00",
+   "status": "upcoming",
+   "note": "考场：数学楼 301",
+   "days_left": 20,
+   "state": "upcoming"
+  }
+ ],
+ "meta": {
+  "total": 4,
+  "upcoming_count": 3,
+  "expired_count": 0,
+  "today": "2026-12-27"
+ }
+}
