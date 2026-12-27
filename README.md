@@ -1,5 +1,11 @@
 # 研途面板 · Mtpan
 
+[![Live demo](https://img.shields.io/badge/demo-GitHub%20Pages-3a63c8)](https://rainycrew.github.io/mtpan/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)
+![Flask 3.x](https://img.shields.io/badge/Flask-3.x-000000?logo=flask&logoColor=white)
+[![Latest release](https://img.shields.io/github/v/release/Rainycrew/mtpan?display_name=tag)](https://github.com/Rainycrew/mtpan/releases)
+
 > 把个人状态、通知、课表、考试、待办、论文、项目与考研目标，收进一个安静、快速的自托管学习工作台。  
 > A calm, self-hosted study & research workspace for your status, notices, timetable, exams, todos, papers, projects and graduate-school targets.
 
@@ -145,6 +151,10 @@ mtpan/
 └─ uploads/ · data/        # 运行时文件（已被 .gitignore 忽略）
 ```
 
+### 参与贡献
+
+欢迎提交 Issue 和 Pull Request。参与前请阅读 [贡献指南](CONTRIBUTING.md) 和 [行为准则](CODE_OF_CONDUCT.md)；安全问题请按 [安全策略](SECURITY.md) 私下报告；无障碍相关反馈与说明见 [无障碍说明](ACCESSIBILITY.md)。
+
 ### License
 
 [MIT](LICENSE) © 2026 mtpan contributors
@@ -284,6 +294,10 @@ mtpan/
 ├─ DEPLOY.md               # bilingual deployment guide
 └─ uploads/ · data/        # runtime files (gitignored)
 ```
+
+### Contributing
+
+Issues and pull requests are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md) first. Report security issues privately per [SECURITY.md](SECURITY.md); see [ACCESSIBILITY.md](ACCESSIBILITY.md) for accessibility notes and feedback.
 
 ### License
 
