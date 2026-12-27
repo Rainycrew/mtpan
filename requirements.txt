@@ -1,0 +1,11 @@
+# mtpan - runtime dependencies
+# install:  pip install -r requirements.txt
+#
+# NOTE: keep this file ASCII-only.
+# Old pip versions decode requirements.txt with the system locale encoding
+# (GBK on Chinese Windows) and crash on non-ASCII comment lines.
+
+Flask>=3.0
+
+# only needed by import_schedule_pdf.py (importing a timetable PDF)
+pypdf>=4.0

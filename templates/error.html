@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block content %}
+  <div class="container" style="max-width:720px;padding-top:48px">
+    <div class="card card--pad anim-fade-up">
+      <div class="eyebrow">Error {{ code }}</div>
+      <h1 class="page-head__title" style="margin-top:10px">{{ message }}</h1>
+      <p class="muted" style="margin-top:10px">可以返回仪表盘继续使用，或稍后重试。</p>
+      <div class="row" style="margin-top:var(--sp-5)">
+        <a class="btn btn--primary" href="/" data-route>返回仪表盘</a>
+        <button class="btn" onclick="window.history.back()">回到上一页</button>
+      </div>
+    </div>
+  </div>
+{% endblock %}

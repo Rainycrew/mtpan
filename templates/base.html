@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light" />
+  <title>{{ page_title|default('仪表盘', true) }} · 研途面板</title>
+  <meta name="description" content="个人学习与研究管理面板：状态、通知、课表、考试、待办与论文进度" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%231b1b1a'/><circle cx='11' cy='21' r='3' fill='%23f6f6f4'/><circle cx='21' cy='11' r='3' fill='%233a63c8'/><path d='M14 19c3-1 2-5 5-6' stroke='%23f6f6f4' stroke-width='2' fill='none'/></svg>" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/base.css') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/components.css') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/views.css') }}" />
+  {% block head %}{% endblock %}
+</head>
+<body data-mode="{{ mode|default('spa') }}" data-view="{{ active|default('dashboard') }}">
+  {% include '_icons.html' %}
+
+  <div class="shell">
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <a class="brand" href="/" data-route aria-label="返回仪表盘">
+          <span class="brand__mark">
+            <svg aria-hidden="true"><use href="#i-route"></use></svg>
+          </span>
+          <span class="brand__text">
+            <span class="brand__title">{{ student_name if student_name else '研途面板' }}</span>
+            <span class="brand__sub">STUDY · RESEARCH</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="模块导航">
+          {% for module in modules %}
+            <a class="nav__link {% if module.key == active %}is-active{% endif %}" href="{{ module.path }}" data-route>
+              <svg aria-hidden="true"><use href="#i-{{ module.icon }}"></use></svg>
+              <span>{{ module.label }}</span>
+            </a>
+          {% endfor %}
+        </nav>
+
+        <div class="topbar__meta">
+          <span data-clock-date></span>
+          <span class="clock" data-clock>--:--</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      {% block content %}{% endblock %}
+    </main>
+  </div>
+
+  <script type="module" src="{% block script %}{{ url_for('static', filename='js/app.js') }}{% endblock %}"></script>
+</body>
+</html>

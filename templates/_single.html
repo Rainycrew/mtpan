@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+
+{% block content %}
+  <div class="container" id="view-root">
+    <div class="card card--pad"><div class="skeleton skeleton--title" style="width:220px"></div></div>
+  </div>
+{% endblock %}
+
+{% block script %}{{ url_for('static', filename='js/pages.js') }}{% endblock %}
