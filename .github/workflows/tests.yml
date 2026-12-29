@@ -1,0 +1,76 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: API and frontend checks (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.12"]
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Python dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Start loopback-only test server
+        env:
+          PYTHONIOENCODING: utf-8
+        run: |
+          python app.py --host=127.0.0.1 --admin-host=127.0.0.1 --port=5100 --admin-port=5101 > server.log 2>&1 &
+          echo $! > server.pid
+          python - <<'PY'
+          import time
+          import urllib.request
+
+          for attempt in range(30):
+              try:
+                  with urllib.request.urlopen("http://127.0.0.1:5100/api/status", timeout=2) as response:
+                      if response.status == 200:
+                          print("test server ready")
+                          break
+              except Exception:
+                  time.sleep(1)
+          else:
+              raise SystemExit("test server did not start in time")
+          PY
+
+      - name: API smoke tests (161 checks)
+        run: python tests/smoke_test.py http://127.0.0.1:5101 http://127.0.0.1:5100
+
+      - name: Security model checks (31 checks)
+        run: python tests/security_check.py
+
+      - name: Static API call check
+        run: python tests/api_call_check.py
+
+      - name: Frontend module checks
+        run: |
+          node tests/import_lint.mjs
+          node tests/module_link_check.mjs
+
+      - name: Show server log on failure
+        if: failure()
+        run: tail -n 100 server.log
